@@ -1,0 +1,1 @@
+This is an example text file used to test the wordcount python script. 3 will be used 3 times. Three, three, three. 4 will be used 4 times. Four, four, four, four.
